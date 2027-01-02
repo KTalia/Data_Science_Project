@@ -3,7 +3,6 @@
 A three-stage study from enrolment to the end of the second semester.
 
 **Talia Kastrati** · DS 502 Data Science in Python · International Balkan University, Skopje
-Mentor: Asst. Prof. Dr. Neslihan Ademi
 
 ## Notebooks
 
